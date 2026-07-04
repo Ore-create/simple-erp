@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: simple-erp
+
+  datasource:
+    url: jdbc:h2:mem:erp;MODE=PostgreSQL
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+server:
+  port: ${PORT:8080}
